@@ -2,7 +2,9 @@
 Проект містить базу даних граматичного словника ([mph_ua.db - 261500 реєстрових одиниць](https://github.com/LinguisticAndInformationSystems/mphdict/tree/master/src/data)), що зберігає інформацію про слова, всі словозмінні класи, властиві їм квазіфлексії, акцентуаційні класи та інші дані, бібліотеки роботи з базою, сервісну консольну програму маніпуляції даними бази та веб-систему словника.
 * mphdict - бібліотека роботи з базою даних граматичного словника
 * mphcon - консольна програма маніпуляції даними БД граматичного словника
-* mphweb - інформаційна веб-система граматичного словника
+* mphweb - веб-система граматичного словника
+
+[Граматичний словник](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/system.JPG)
 
 ## Структура бази даних граматичного словника
 ![Структура бази даних](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/dbStructure.JPG)
