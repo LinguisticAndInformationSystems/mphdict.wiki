@@ -7,6 +7,9 @@
 ## Інтерфейс граматичного словника
 ![Граматичний словник](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/system.JPG)
 
+
+![Граматичний словник, фільтрація реєстру](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/query_word_part.JPG)
+
 ## Структура бази даних граматичного словника
 ![Структура бази даних](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/dbStructure.JPG)
 
