@@ -7,8 +7,11 @@
 ## Інтерфейс граматичного словника
 ![Граматичний словник](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/system.JPG)
 
-
 ![Граматичний словник, фільтрація реєстру](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/query_word_part.JPG)
+
+![Граматичний словник, вибір за частиною мови](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/query_gr.JPG)
+
+![Граматичний словник, вибір словозмінного класу](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/query_gr.JPG)
 
 ## Структура бази даних граматичного словника
 ![Структура бази даних](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/dbStructure.JPG)
