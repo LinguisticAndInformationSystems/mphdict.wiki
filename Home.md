@@ -11,7 +11,7 @@
 
 ![Граматичний словник, вибір за частиною мови](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/query_gr.JPG)
 
-![Граматичний словник, вибір словозмінного класу](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/query_gr.JPG)
+![Граматичний словник, вибір словозмінного класу](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/query_pclass.JPG)
 
 ## Структура бази даних граматичного словника
 ![Структура бази даних](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/dbStructure.JPG)
