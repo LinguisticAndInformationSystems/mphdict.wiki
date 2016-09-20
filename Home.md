@@ -4,6 +4,8 @@
 * mphcon - консольна програма маніпуляції даними БД граматичного словника
 * mphweb - веб-система граматичного словника
 
+[Ми на Фейсбук](https://www.facebook.com/USofTrod-180689769033511/)
+
 ## Інтерфейс граматичного словника
 ![Граматичний словник](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/system.JPG)
 
