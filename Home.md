@@ -7,13 +7,13 @@
 ## Інтерфейс граматичного словника
 ![Граматичний словник](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/system.JPG)
 
-### Фільтрація реєстру словника
+### Фільтрація реєстру словника за наявністю заданих символів в реєстрових словах
 ![Граматичний словник, фільтрація реєстру](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/query_word_part.JPG)
 
 ### фільтрація реєстру за належністю до певної частини мови
 ![Граматичний словник, вибір за частиною мови](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/query_gr.JPG)
 
-### Відбір реєстрових слів за належністю до словозмінного класу
+### фільтрація реєстру за належністю до словозмінного класу
 ![Граматичний словник, вибір словозмінного класу](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/query_pclass.JPG)
 
 ## Структура бази даних граматичного словника
