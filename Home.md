@@ -9,6 +9,9 @@
 ## Інтерфейс граматичного словника
 ![Граматичний словник](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/system.JPG)
 
+### Словозмінні класи
+![Словозмінні класи](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pcls.JPG)
+
 ### Фільтрація реєстру словника за наявністю заданих символів в реєстрових словах
 ![Граматичний словник, фільтрація реєстру](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/query_word_part.JPG)
 
