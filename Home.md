@@ -1,16 +1,18 @@
 # Граматичний словник української мови +
-Проект містить SQLite базу даних граматичного словника ([mph_ua.db - 261499 реєстрові одиниці](https://github.com/LinguisticAndInformationSystems/mphdict/tree/master/src/data)), що зберігає інформацію про слова, всі словозмінні класи, властиві їм квазіфлексії, акцентуаційні класи та інші дані, бібліотеки роботи з базою, сервісну консольну програму маніпуляції даними бази та веб-систему словника.
+Проект містить SQLite бази даних граматичних словників ([українська: mph_ua.db - 261499 реєстрові одиниці, російська: mph_ru.db - 169733 реєстрові одиниці](https://github.com/LinguisticAndInformationSystems/mphdict/tree/master/src/data)), що зберігають інформацію про слова, всі словозмінні класи, властиві їм квазіфлексії, акцентуаційні класи та інші дані, бібліотеки роботи з базою, сервісну консольну програму та веб-систему словника.
 * mphdict - бібліотека роботи з базою даних граматичного словника
-* mphcon - консольна програма маніпуляції даними БД граматичного словника
+* mphcon - сервісна консольна програма 
 * mphweb - веб-система граматичного словника
 
 [Ми на Фейсбук](https://www.facebook.com/USofTrod-180689769033511/)
 
-## Інтерфейс граматичного словника
-![Граматичний словник](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/system.JPG)
+## Інтерфейс граматичного словника української мови
+![Інтерфейс граматичного словника української мови
+](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/system.JPG)
 
-### Словозмінні класи
-![Словозмінні класи](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pcls.JPG)
+### Словозмінні класи граматичного словника української мови
+![Словозмінні класи граматичного словника української мови
+](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pcls.JPG)
 
 ### Фільтрація реєстру словника за наявністю заданих символів в реєстрових словах
 ![Граматичний словник, фільтрація реєстру](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/query_word_part.JPG)
@@ -20,6 +22,12 @@
 
 ### фільтрація реєстру за належністю до заданого словозмінного класу
 ![Граматичний словник, вибір словозмінного класу](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/query_pclass.JPG)
+
+### Граматичний словник російської мови
+![Граматичний словник російської мови](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/system_ru.JPG)
+
+### Словозмінні класи граматичного словника російської мови
+![Словозмінні класи граматичного словника російської мови](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pcls_ru.JPG)
 
 ## Структура бази даних граматичного словника
 ![Структура бази даних](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/dbStructure.JPG)
