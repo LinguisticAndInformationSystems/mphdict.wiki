@@ -6,6 +6,12 @@
 
 [Ми на Фейсбук](https://www.facebook.com/USofTrod-180689769033511/)
 
+#### Required software
+
+[.NET Core](https://github.com/dotnet/core/)
+[ASP.NET Core](https://github.com/aspnet/home)
+[How to start](https://www.microsoft.com/net/core)
+
 ## Інтерфейс граматичного словника української мови
 ![Інтерфейс граматичного словника української мови
 ](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/system.JPG)
@@ -28,14 +34,6 @@
 
 ### Словозмінні класи граматичного словника російської мови
 ![Словозмінні класи граматичного словника російської мови](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pcls_ru.JPG)
-
-#### Required software
-
-[.NET Core](https://github.com/dotnet/core/)
-
-[ASP.NET Core](https://github.com/aspnet/home)
-
-[How to start](https://www.microsoft.com/net/core)
 
 ## Структура бази даних граматичного словника
 ![Структура бази даних](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/dbStructure.JPG)
