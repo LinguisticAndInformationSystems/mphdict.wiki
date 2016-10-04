@@ -9,7 +9,9 @@
 #### Required software
 
 [.NET Core](https://github.com/dotnet/core/)
+
 [ASP.NET Core](https://github.com/aspnet/home)
+
 [How to start](https://www.microsoft.com/net/core)
 
 ## Інтерфейс граматичного словника української мови
