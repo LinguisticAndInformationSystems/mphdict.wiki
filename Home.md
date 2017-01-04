@@ -12,7 +12,7 @@
 
 [ASP.NET Core](https://github.com/aspnet/home)
 
-[How to start](https://www.microsoft.com/net/core)
+[How to start](https://www.microsoft.com/net/core/platform)
 
 ## Інтерфейс граматичного словника української мови
 ![Інтерфейс граматичного словника української мови
