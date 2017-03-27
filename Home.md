@@ -1,8 +1,8 @@
 # Граматичний словник української мови +
-Проект містить SQLite бази даних граматичних словників ([українська: mph_ua.db - 261499 реєстрові одиниці, російська: mph_ru.db - 169733 реєстрові одиниці](https://github.com/LinguisticAndInformationSystems/mphdict/tree/master/src/data)), що зберігають інформацію про слова, всі словозмінні класи, властиві їм квазіфлексії, акцентуаційні класи та інші дані, бібліотеки роботи з базою, сервісну консольну програму та веб-систему словника.
+Проект містить SQLite бази даних граматичних словників ([українська: mph_ua.db - 261499 реєстрові одиниці, російська: mph_ru.db - 169733 реєстрові одиниці](https://github.com/LinguisticAndInformationSystems/mphdict/tree/master/src/data)), що зберігають інформацію про слова, всі словозмінні класи, властиві їм квазіфлексії, акцентуаційні класи та інші дані, словників синонімів ([українська: synsets_ua.db - понад 68 тис. реєстрових одиниць, понад 18 тис. синонімічних рядів, російська: synsets_ru.db - понад 21 тис. реєстрових одиниць, понад 5 тис. синонімічних рядів](https://github.com/LinguisticAndInformationSystems/mphdict/tree/master/src/data)), бібліотеки роботи з базою, сервісну консольну програму та веб-систему словника.
 * mphdict - бібліотека роботи з базою даних граматичного словника
 * mphcon - сервісна консольна програма 
-* mphweb - веб-система граматичного словника
+* mphweb - веб-система граматичного словника та словника синонімів
 
 [Ми на Фейсбук](https://www.facebook.com/USofTrod-180689769033511/)
 
@@ -14,13 +14,16 @@
 
 [How to start](https://www.microsoft.com/net/core/platform)
 
-## Інтерфейс граматичного словника української мови
+## Інтерфейс граматичного словника та словника синонімів української мови
 ![Інтерфейс граматичного словника української мови
 ](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/system.JPG)
 
 ### Словозмінні класи граматичного словника української мови
 ![Словозмінні класи граматичного словника української мови
 ](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pcls.JPG)
+
+### Словник синонімів
+![Словник синонімів](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/synsets.JPG)
 
 ### Фільтрація реєстру словника за наявністю заданих символів в реєстрових словах
 ![Граматичний словник, фільтрація реєстру](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/query_word_part.JPG)
@@ -37,10 +40,16 @@
 ### Словозмінні класи граматичного словника російської мови
 ![Словозмінні класи граматичного словника російської мови](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pcls_ru.JPG)
 
+### Словник синонімів
+![Словник синонімів](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/synsets_ru.JPG)
+
 ## Структура бази даних граматичного словника
 ![Структура бази даних](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/dbStructure.JPG)
 
-## Формування всіх словоформ обраного слова
+## Структура бази даних словника синонімів
+![Структура бази даних](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/dbSynStructure.JPG)
+
+## Алгоритм формування всіх словоформ обраного слова
 1. Береться запис з таблиці «nom», наприклад:
 
 reestr        field2   part (частина мови, табл. «parts»)     type (словозмінний тип, табл. "indents")
@@ -70,7 +79,7 @@ flex	type
 
 Отримання словоформ відбувається додаванням флексій до основи «аграрн».
 
-## Розстановка наголосів
+## Алгоритм розстановки наголосів
 
 Наголос (як основний, так і побічний) в українських словах проставляється лише на голосних літерах (А, Е, Є, И, І, Ї, О, У, Ю, Я, а, е, є, и, і, ї , о, у, ю, я).
 
