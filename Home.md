@@ -40,7 +40,7 @@
 ### Словозмінні класи граматичного словника російської мови
 ![Словозмінні класи граматичного словника російської мови](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pcls_ru.JPG)
 
-### Словник синонімів
+### Словник синонімів російської мови
 ![Словник синонімів](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/synsets_ru.JPG)
 
 ## Структура бази даних граматичного словника
