@@ -2,10 +2,9 @@
 
 Проект містить SQLite бази даних граматичних словників, що зберігають інформацію про слова, всі словозмінні класи, властиві їм квазіфлексії, акцентуаційні класи та інші дані, бази даних словників синонімів, бібліотеку роботи з базами (mphdict  project) та веб-систему словників (mphweb project):
 
-* #### [Граматичний словник](https://github.com/LinguisticAndInformationSystems/mphdict/wiki/%D0%93%D1%80%D0%B0%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%BD%D0%B8%D0%B9-%D1%81%D0%BB%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA)
-* #### [Словник синонімів](https://github.com/LinguisticAndInformationSystems/mphdict/wiki/%D0%A1%D0%BB%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA-%D1%81%D0%B8%D0%BD%D0%BE%D0%BD%D1%96%D0%BC%D1%96%D0%B2)
+* #### [Граматичний словник](https://github.com/LinguisticAndInformationSystems/mphdict/wiki/%D0%93%D1%80%D0%B0%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%BD%D0%B8%D0%B9-%D1%81%D0%BB%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA) * #### [Словник синонімів](https://github.com/LinguisticAndInformationSystems/mphdict/wiki/%D0%A1%D0%BB%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA-%D1%81%D0%B8%D0%BD%D0%BE%D0%BD%D1%96%D0%BC%D1%96%D0%B2)
 
-#### Інтерфейс словника
+#### Інтерфейс системи
 ![Інтерфейс словника](https://github.com/LinguisticAndInformationSystems/mphdict/raw/master/docs/system.JPG)
 
 Чому наша система, що є у нас і чого немає в жодному іншому українському словнику - три головні речі + 1: 
