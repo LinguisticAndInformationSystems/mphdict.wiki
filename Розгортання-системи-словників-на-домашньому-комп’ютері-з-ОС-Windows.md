@@ -30,17 +30,21 @@ b.	Перезавантажте систему.
 
 ![налаштування](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pr_4.png)
 
-### 5. В папку «mphdict» перепишіть файли опублікованого проекту (як створити публікацію проекту дивіться нижче).
+### 5. Переписати файли проекту:
+В папку «mphdict» перепишіть файли опублікованого проекту (як створити публікацію проекту дивіться нижче).
 
-### 6. В папку «data» перепишіть бази даних (як завантажити та отримати бази даних дивіться нижче)
+### 6. Переписати файли БД:
+В папку «data» перепишіть бази даних (як завантажити та отримати бази даних дивіться нижче)
 
 ![налаштування](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pr_5.png)
 
-### 7. Для роботи служби IIS повинен бути наданий дозвіл на читання/запис для папки «C:\inetpub\wwwroot\data»:
+### 7. Перевірити наявність дозволу читання/запису на папку з БД:
+Для роботи служби IIS повинен бути наданий дозвіл на читання/запис для папки «C:\inetpub\wwwroot\data»:
 
 ![налаштування](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pr_6.png)
 
-### 8. Створення застосування в IIS Manager: правою кнопкою миші натисніть на пункті «Default Web Site» та в випадаючому меню виберіть пункт «Add Application»:
+### 8. Створення застосування в IIS Manager: 
+правою кнопкою миші натисніть на пункті «Default Web Site» та в випадаючому меню виберіть пункт «Add Application»:
 
 ![налаштування](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pr_7.png)
 
@@ -48,7 +52,8 @@ b.	Перезавантажте систему.
 
 ![налаштування](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pr_8.png)
 
-### 9. Відкрийте браузер та наберіть в адресний рядок браузера http://localhost/mphdict/ – відкриється головне вікно системи словників:
+### 9. Запуск Системи:
+Відкрийте браузер та наберіть в адресний рядок браузера http://localhost/mphdict/ – відкриється головне вікно системи словників:
 ![Система словників](https://github.com/LinguisticAndInformationSystems/mphdict/raw/master/docs/system.JPG)
 
 
