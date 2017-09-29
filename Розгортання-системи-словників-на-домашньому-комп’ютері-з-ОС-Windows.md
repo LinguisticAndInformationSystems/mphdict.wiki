@@ -1,8 +1,8 @@
-## Операційні системи, що підтримуються:
+### Операційні системи, що підтримуються:
 * Windows 7 and newer
 * Windows Server 2008 R2 and newer
 
-1. Конфігурування IIS:
+### 1. Конфігурування IIS:
 
 Зайдіть в налаштування та відкрийте вікно «Windows Features»:
 Control Panel > Programs > Programs and Features > Turn Windows features on or off (left side of the screen). 
