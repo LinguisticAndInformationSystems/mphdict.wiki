@@ -1,3 +1,4 @@
+[На головну](https://github.com/LinguisticAndInformationSystems/mphdict/wiki)
 ## Налаштування системи для хостінгу застосування ASP.NET Core на Windows з IIS, та розгортання застосування.
 
 
