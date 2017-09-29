@@ -1,0 +1,52 @@
+## Операційні системи, що підтримуються:
+* Windows 7 and newer
+* Windows Server 2008 R2 and newer
+
+1. Конфігурування IIS:
+
+Зайдіть в налаштування та відкрийте вікно «Windows Features»:
+Control Panel > Programs > Programs and Features > Turn Windows features on or off (left side of the screen). 
+Відкрийте групу для Internet Information Services and Web Management Tools. 
+Перевірте пункти: IIS Management Console та World Wide Web Services.
+
+[img1]
+
+Залиште функції за замовчуванням для World Wide Web Services або налаштуйте функції IIS відповідно до ваших потреб. 
+Після встановлення IIS на Вашому комп’ютері з’явиться папка сайтів IIS «C:\inetpub»
+Для керуванням IIS слугує Консоль керування IIS – Control Panel > Administration > Internet Information Services (IIS) Manager:
+
+[img2]
+
+2. Встановлення .NET Core Windows Server Hosting bundle
+a.	Встановіть [.NET Core Windows Server Hosting bundle](https://aka.ms/dotnetcore.2.0.0-windowshosting) на Ваш комп’ютер. Пакет встановлює .NET Core Runtime, .NET Core Library, and the ASP.NET Core Module. Модуль створює проксі між IIS та сервером Kestrel. Увага: Якщо у системі немає підключення до Інтернету, завантажте та встановіть [Microsoft Visual C++ 2015 Redistributable](https://www.microsoft.com/download/details.aspx?id=53840) перед встановленням комплекту .NET Core Windows Server Hosting bundle.
+b.	Перезавантажте систему.
+
+3. Створення пулу “dict” в IIS Manager:
+
+[img3]
+
+4. Створення сайту системи словників в IIS:
+В папці сайтів IIS «C:\inetpub\wwwroot» створити папку «mphdict», яка міститиме опубліковані папки та файли програми, та папку «data», що буде містити бази даних системи.
+
+[img4]
+
+5. В папку «mphdict» перепишіть файли опублікованого проекту (як створити публікацію проекту дивіться нижче).
+
+6. В папку «data» перепишіть бази даних (як завантажити та отримати бази даних дивіться нижче)
+
+[img5]
+
+7. Для роботи служби IIS повинен бути наданий дозвіл на читання/запис для папки «C:\inetpub\wwwroot\data»:
+
+[img6]
+
+8. Створення застосування в IIS Manager: правою кнопкою миші натисніть на пункті «Default Web Site» та в випадаючому меню виберіть пункт «Add Application»:
+
+[img7]
+
+Заповніть вікно створення застосування, як показано нижче, та натисніть кнопку «Ok»:
+
+[img8]
+
+9. Відкрийте браузер та наберіть в адресний рядок браузера http://localhost/mphdict/ – відкриється головне вікно системи словників:
+![Система словників](https://github.com/LinguisticAndInformationSystems/mphdict/raw/master/docs/system.JPG)
