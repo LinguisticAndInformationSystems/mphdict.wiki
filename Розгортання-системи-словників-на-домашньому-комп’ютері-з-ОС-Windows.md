@@ -1,3 +1,6 @@
+## Налаштування системи для хостінгу застосування ASP.NET Core на Windows з IIS, та розгортання застосування.
+
+
 ### Операційні системи, що підтримуються:
 * Windows 7 and newer
 * Windows Server 2008 R2 and newer
@@ -57,20 +60,24 @@ b.	Перезавантажте систему.
 ![Система словників](https://github.com/LinguisticAndInformationSystems/mphdict/raw/master/docs/system.JPG)
 
 
-### Встановлення Visual Studio Community 2017 та створення публікації системи
+## Встановлення Visual Studio Community 2017 та створення публікації системи
 
-### 1. Завантажити та встановити Visual Studio Community 2017 https://www.visualstudio.com/downloads/
+### 1. Завантажити та встановити Visual Studio Community 2017 
+https://www.visualstudio.com/downloads/
 
-### 2. Зайти на сторінку проекту на github https://github.com/LinguisticAndInformationSystems/mphdict та завантажити проект:
+### 2. Завантажити проект:
+Зайти на сторінку проекту на github https://github.com/LinguisticAndInformationSystems/mphdict та завантажити проект:
 
 ![налаштування](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pr_9.png)
 
-### 3. Розархівувати проект та відкрити в Visual Studio Community 2017, запустивши в Windows Explorer файл «mphdict.sln».
+### 3. Запустити проект:
+Розархівувати проект та відкрити в Visual Studio Community 2017, запустивши в Windows Explorer файл «mphdict.sln».
 
 ### 4. Запустити створення публікації проекту:
 
 ![налаштування](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pr_10.png)
 
-### 5. Встановити налаштування, як показано нижче та натиснути кнопку "Publish":
+### 5. Створити публікацію:
+Встановити налаштування, як показано нижче та натиснути кнопку "Publish":
 
 ![налаштування](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pr_11.png)
