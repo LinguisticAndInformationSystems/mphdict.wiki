@@ -17,30 +17,30 @@ Control Panel > Programs > Programs and Features > Turn Windows features on or o
 
 ![налаштування](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pr_2.png)
 
-2. Встановлення .NET Core Windows Server Hosting bundle
+### 2. Встановлення .NET Core Windows Server Hosting bundle
 a.	Встановіть [.NET Core Windows Server Hosting bundle](https://aka.ms/dotnetcore.2.0.0-windowshosting) на Ваш комп’ютер. Пакет встановлює .NET Core Runtime, .NET Core Library, and the ASP.NET Core Module. Модуль створює проксі між IIS та сервером Kestrel. Увага: Якщо у системі немає підключення до Інтернету, завантажте та встановіть [Microsoft Visual C++ 2015 Redistributable](https://www.microsoft.com/download/details.aspx?id=53840) перед встановленням комплекту .NET Core Windows Server Hosting bundle.
 b.	Перезавантажте систему.
 
-3. Створення пулу “dict” в IIS Manager:
+### 3. Створення пулу “dict” в IIS Manager:
 
 ![налаштування](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pr_3.png)
 
-4. Створення сайту системи словників в IIS:
+### 4. Створення сайту системи словників в IIS:
 В папці сайтів IIS «C:\inetpub\wwwroot» створити папку «mphdict», яка міститиме опубліковані папки та файли програми, та папку «data», що буде містити бази даних системи.
 
 ![налаштування](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pr_4.png)
 
-5. В папку «mphdict» перепишіть файли опублікованого проекту (як створити публікацію проекту дивіться нижче).
+### 5. В папку «mphdict» перепишіть файли опублікованого проекту (як створити публікацію проекту дивіться нижче).
 
-6. В папку «data» перепишіть бази даних (як завантажити та отримати бази даних дивіться нижче)
+### 6. В папку «data» перепишіть бази даних (як завантажити та отримати бази даних дивіться нижче)
 
 ![налаштування](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pr_5.png)
 
-7. Для роботи служби IIS повинен бути наданий дозвіл на читання/запис для папки «C:\inetpub\wwwroot\data»:
+### 7. Для роботи служби IIS повинен бути наданий дозвіл на читання/запис для папки «C:\inetpub\wwwroot\data»:
 
 ![налаштування](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pr_6.png)
 
-8. Створення застосування в IIS Manager: правою кнопкою миші натисніть на пункті «Default Web Site» та в випадаючому меню виберіть пункт «Add Application»:
+### 8. Створення застосування в IIS Manager: правою кнопкою миші натисніть на пункті «Default Web Site» та в випадаючому меню виберіть пункт «Add Application»:
 
 ![налаштування](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pr_7.png)
 
@@ -48,5 +48,5 @@ b.	Перезавантажте систему.
 
 ![налаштування](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pr_8.png)
 
-9. Відкрийте браузер та наберіть в адресний рядок браузера http://localhost/mphdict/ – відкриється головне вікно системи словників:
+### 9. Відкрийте браузер та наберіть в адресний рядок браузера http://localhost/mphdict/ – відкриється головне вікно системи словників:
 ![Система словників](https://github.com/LinguisticAndInformationSystems/mphdict/raw/master/docs/system.JPG)
