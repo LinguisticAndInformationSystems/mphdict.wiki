@@ -71,7 +71,7 @@ https://www.visualstudio.com/downloads/
 ![налаштування](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pr_9.png)
 
 ### 3. Запустити проект:
-Розархівувати проект та відкрити в Visual Studio Community 2017, запустивши в Windows Explorer файл «mphdict.sln».
+Розархівувати проект та відкрити в Visual Studio Community 2017, запустивши в Windows Explorer файл «mphdict.sln» (бази даних словників містяться в папці "...mphdict\src\data").
 
 ### 4. Запустити створення публікації проекту:
 
