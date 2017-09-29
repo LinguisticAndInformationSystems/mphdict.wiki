@@ -50,3 +50,22 @@ b.	Перезавантажте систему.
 
 ### 9. Відкрийте браузер та наберіть в адресний рядок браузера http://localhost/mphdict/ – відкриється головне вікно системи словників:
 ![Система словників](https://github.com/LinguisticAndInformationSystems/mphdict/raw/master/docs/system.JPG)
+
+
+### Встановлення Visual Studio Community 2017 та створення публікації системи
+
+### 1. Завантажити та встановити Visual Studio Community 2017 https://www.visualstudio.com/downloads/
+
+### 2. Зайти на сторінку проекту на github https://github.com/LinguisticAndInformationSystems/mphdict та завантажити проект:
+
+![налаштування](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pr_9.png)
+
+### 3. Розархівувати проект та відкрити в Visual Studio Community 2017, запустивши в Windows Explorer файл «mphdict.sln».
+
+### 4. Запустити створення публікації проекту:
+
+![налаштування](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pr_10.png)
+
+### 5. Встановити налаштування, як показано нижче та натиснути кнопку "Publish":
+
+![налаштування](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pr_11.png)
