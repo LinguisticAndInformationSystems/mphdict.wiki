@@ -26,6 +26,8 @@ a.	Встановіть [.NET Core Windows Server Hosting bundle](https://aka.ms
 b.	Перезавантажте систему.
 
 ### 3. Створення пулу “dict” в IIS Manager:
+Запустіть Консоль керування IIS – Control Panel > Administration > Internet Information Services (IIS) Manager
+Натисніть на пункт "Application Pools" ліворуч та виберіть "Add Application Pool..." праворуч вікна.
 
 ![налаштування](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pr_3.png)
 
