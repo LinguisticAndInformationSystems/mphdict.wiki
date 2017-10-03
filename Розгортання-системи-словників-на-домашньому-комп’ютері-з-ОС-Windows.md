@@ -84,3 +84,5 @@ https://www.visualstudio.com/downloads/
 Встановити налаштування, як показано нижче та натиснути кнопку "Publish":
 
 ![налаштування](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pr_11.png)
+
+Зібраний проект буде розміщено у папці "C:\inetpub\wwwroot\mphdict".
