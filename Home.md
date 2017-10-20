@@ -11,8 +11,14 @@
 
 [Ми на Фейсбук](https://www.facebook.com/USofTrod-180689769033511/)
 
-#### Інтерфейс системи
+#### Інтерфейс системи, граматичний словник
 ![Інтерфейс словника](https://github.com/LinguisticAndInformationSystems/mphdict/raw/master/docs/system.JPG)
+
+#### Інтерфейс системи, словник синонімів
+![Інтерфейс словника](https://github.com/LinguisticAndInformationSystems/mphdict/raw/master/docs/synsets.JPG)
+
+#### Інтерфейс системи, етимологічний словник
+![Інтерфейс словника](https://github.com/LinguisticAndInformationSystems/mphdict/raw/master/docs/etym.png)
 
 Чому наша система, що є у нас і чого немає в жодному іншому українському словнику - три головні речі + 1: 
 1. Ми описали внутрішню структуру бази даних словника і перші відкрили алгоритми роботи з даними. 
