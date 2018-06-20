@@ -22,7 +22,7 @@ Control Panel > Programs > Programs and Features > Turn Windows features on or o
 ![налаштування](https://github.com/LinguisticAndInformationSystems/mphdict/blob/master/docs/pr_2.png)
 
 ### 2. Встановлення .NET Core Windows Server Hosting bundle
-a.	Встановіть [.NET Core Windows Server Hosting bundle](https://aka.ms/dotnetcore.2.0.0-windowshosting) на Ваш комп’ютер. Пакет встановлює .NET Core Runtime, .NET Core Library, and the ASP.NET Core Module. Модуль створює проксі між IIS та сервером Kestrel. Увага: Якщо у системі немає підключення до Інтернету, завантажте та встановіть [Microsoft Visual C++ 2015 Redistributable](https://www.microsoft.com/download/details.aspx?id=53840) перед встановленням комплекту .NET Core Windows Server Hosting bundle.
+a.	Встановіть [.NET Core Windows Server Hosting bundle](https://dotnetfeed.blob.core.windows.net/orchestrated-release-2-1/20180605-09/final/assets/aspnetcore/Runtime/2.1.1/dotnet-hosting-2.1.1-win.exe) на Ваш комп’ютер. Пакет встановлює .NET Core Runtime, .NET Core Library, and the ASP.NET Core Module. Модуль створює проксі між IIS та сервером Kestrel. Увага: Якщо у системі немає підключення до Інтернету, завантажте та встановіть [Microsoft Visual C++ 2015 Redistributable](https://www.microsoft.com/download/details.aspx?id=53840) перед встановленням комплекту .NET Core Windows Server Hosting bundle.
 b.	Перезавантажте систему.
 
 ### 3. Створення пулу “dict” в IIS Manager:
