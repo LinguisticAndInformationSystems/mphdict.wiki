@@ -15,6 +15,11 @@ Cистема словників працює під керуванням лиш
 
 ## <span name="make-sys">Як самому зібрати систему</span>
 Для створення desktop версії системи ми підготували проект "mphdeck".
+
 Як самому зібрати проект можна ознайомитись на сторінці http://www.cross-platform-blog.com/electron.net/electron.net-musicplayer-app-with-asp.net-core/
+
 Зібраний проект розташований в папці "mphdeck\bin\desktop\ElectronNET.Host-win32-x64". 
+
 Після цього в папку "mphdeck\ElectronNET.Host-win32-x64\resources\app\" перепишіть папку "data" з базами даних словників, що знаходиться в папці проекту "mphdict\src\" або на github https://github.com/LinguisticAndInformationSystems/mphdict/tree/master/src/
+
+Запуск системи - ElectronNET.Host-win32-x64\ElectronNET.Host.exe
